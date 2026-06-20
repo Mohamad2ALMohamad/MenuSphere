@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="MenuSphere.Domain/MenuSphere.Domain.csproj" />
+  <Project Path="MenuSphere.Infrastructure/MenuSphere.Infrastructure.csproj" />
+  <Project Path="MenuSphere/MenuSphere.csproj" />
+</Solution>

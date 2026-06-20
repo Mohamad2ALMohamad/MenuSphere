@@ -1,0 +1,6 @@
+@MenuSphere_HostAddress = http://localhost:5117
+
+GET {{MenuSphere_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

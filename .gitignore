@@ -1,0 +1,10 @@
+# Visual Studio cache
+.vs/
+
+# Binaries
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
